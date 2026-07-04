@@ -1,0 +1,14 @@
+{
+  "name": "chronic-disease-followup",
+  "version": "1.0.0",
+  "description": "居家慢病随访工作台",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
